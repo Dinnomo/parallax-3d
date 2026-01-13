@@ -1,0 +1,5 @@
+{
+  "name": "Parallax Paint 3D",
+  "description": "A modern, multi-layer drawing application with real-time 3D parallax effects, depth-of-field, and animated GIF export.",
+  "requestFramePermissions": []
+}
